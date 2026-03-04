@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --gray-700: hsl(0, 0%, 20%);
+    --gray-800: hsl(0, 0%, 12%);
+    --gray-900: hsl(0, 0%, 8%);
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(./assets/fonts/static/Inter-Regular.ttf) format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(./assets/fonts/static/Inter-Bold.ttf) format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url(./assets/fonts/static/Inter-SemiBold.ttf) format("truetype");
+    font-weight: 600;
+    font-style: normal;
+}
+
+html {
+    font-family: Inter, sans-serif;
+    scroll-behavior: smooth;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+    color: var(--white);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: var(--gray-900);
+    color: var(--white);
+    position: relative;
+}
+
+ul {
+    list-style: none;
+}
+
+
+.container {
+    background: var(--gray-800);
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+
+    gap: 40px;
+
+    .img-container {
+        display: flex;
+        justify-content: center;
+    }
+
+    .img-container img {
+        border-radius: 50%;
+        width: 100px;
+        height: 100px;
+
+    }
+
+    .profile-text__header {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .profile-name {
+        font-size: 16px;
+
+    }
+
+    .profile-bio {
+        margin-top: 5px;
+    }
+
+    .social-links {
+        width: 100%;
+        /* background-color: #fff; */
+        text-align: center;
+        margin-top: -10px;
+
+    }
+
+    .social-links li {
+        background-color: var(--gray-700);
+        padding: 15px;
+        border-radius: 5px;
+        margin-top: 10px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+    }
+
+
+    .social-links li a {
+        font-size: 14px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+
+    }
+}
+
+
+
+.profile-location {
+    color: var(--green);
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.social-links li:hover {
+    background-color: var(--green);
+    color: var(--gray-900);
+}
+
+.social-links li:active {
+    background-color: var(--green);
+    color: var(--gray-900);
+}
+
+.social-links li a:hover {
+    color: var(--gray-900);
+}
+
+.social-links li a:active {
+    color: var(--gray-900);
+}
